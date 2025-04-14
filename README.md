@@ -23,7 +23,9 @@ This section outlines the various analytical methods employed in the project. Th
 
 ## Tools and techniques
 
-<img src="htmlsupport/NumPy.svg" alt="NumPy Logo" height="60" height="auto"><img src="htmlsupport/python.svg" alt="Python Logo" height="60" height="auto"><img src="htmlsupport/seaborn.svg" alt="Seaborn Logo" height="60" height="auto"><img src="htmlsupport/scikit.svg" alt="Scikit Logo" height="60" height="auto"><img src="htmlsupport/pandas.svg" alt="Pandas Logo" height="60" height="auto"><img src="htmlsupport/Jupyter.svg" alt="Jupyter Logo" height="60" height="auto">
+<img src="htmlsupport/NumPy.svg" alt="NumPy Logo" height="60" style="margin-right: 20px;"><img src="htmlsupport/python.svg" alt="Python Logo" height="60" style="margin-right: 20px;"><img src="htmlsupport/seaborn.svg" alt="Seaborn Logo" height="60" style="margin-right: 20px;"><img src="htmlsupport/scikit.svg" alt="Scikit Logo" height="60" style="margin-right: 20px;"><img src="htmlsupport/pandas.svg" alt="Pandas Logo" height="60" style="margin-right: 20px;"><img src="htmlsupport/Jupyter.svg" alt="Jupyter Logo" height="60" style="margin-right: 20px;">
+
+
 ### NymPy
 
     - Statistical techniques
