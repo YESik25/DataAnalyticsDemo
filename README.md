@@ -1,4 +1,5 @@
-# Data Analytics Demo
+Data Analytics Demo
+======================
 Project Summary as static HTML File
 Access the project summary and source code in a static HTML format through the [index.html](index.html) file.  
 
@@ -30,16 +31,6 @@ The scope of this excersice covers S&P500 data.
 <img src="htmlsupport/NumPy.svg" alt="NumPy Logo" height="60" style="margin-right: 20px;"><img src="htmlsupport/python.svg" alt="Python Logo" height="60" style="margin-right: 20px;"><img src="htmlsupport/seaborn.svg" alt="Seaborn Logo" height="60" style="margin-right: 20px;"><img src="htmlsupport/scikit.svg" alt="Scikit Logo" height="60" style="margin-right: 20px;"><img src="htmlsupport/pandas.svg" alt="Pandas Logo" height="60" style="margin-right: 20px;"><img src="htmlsupport/Jupyter.svg" alt="Jupyter Logo" height="60" style="margin-right: 20px;">
 
 
-### NymPy
-
-    - Statistical techniques
-    - Machine learning models
-## Visualization
-    - Graphs and charts
-    - Interactive dashboards
-## Conclusion
-    - Summary of findings
-    - Future work and recommendations
 ```mermaid
 ---
 config:
@@ -68,3 +59,15 @@ flowchart TB
     style n12 stroke:#000000,fill:transparent
     style n13 stroke:#000000,fill:transparent
     style n17 color:#000000,stroke:#000000,fill:transparent
+
+
+### NymPy
+
+    - Statistical techniques
+    - Machine learning models
+## Visualization
+    - Graphs and charts
+    - Interactive dashboards
+## Conclusion
+    - Summary of findings
+    - Future work and recommendations
