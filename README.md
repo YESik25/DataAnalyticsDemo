@@ -61,6 +61,6 @@ flowchart TB
     style n8 stroke:#000000,fill:#FFFFFF
     style nl stroke:#000000,fill:#FFFFFF
     style n9 stroke:#000000,fill:#FFFFFF
-    style n10 stroke:#000000
-    style n12 stroke:#000000
-    style n13 stroke:#000000
+    style n10 stroke:#000000,fill:transparent
+    style n12 stroke:#000000,fill:transparent
+    style n13 stroke:#000000,fill:transparent
