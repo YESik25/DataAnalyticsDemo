@@ -42,7 +42,7 @@ flowchart TB
     n9 --> n12["The Securities and Exchange Commission (EDGAR)"]
     n10 --> n13["Yahoo Finance"]
     n8 --> n14["Seaborn"] & n15["Internally generated functions"] & n16["scikit-learn"]
-    A --> n17["Instructions (this file)"]
+    A --> n17["Instructions (this document)"]
     n8@{ shape: proc}
     nl@{ shape: disk}
     n9@{ shape: subproc}
@@ -57,7 +57,11 @@ flowchart TB
     style n10 stroke:#000000,fill:transparent
     style n12 stroke:#000000,fill:transparent
     style n13 stroke:#000000,fill:transparent
-    style n17 color:#000000,stroke:#000000,fill:transparent
+    style n14 stroke:#000000
+    style n15 stroke:#000000
+    style n16 stroke:#000000
+    style n17 stroke:#000000
+
 ```
 
 ### NymPy
