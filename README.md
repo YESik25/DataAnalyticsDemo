@@ -36,4 +36,17 @@ This section outlines the various analytical methods employed in the project. Th
 ## Conclusion
     - Summary of findings
     - Future work and recommendations
-
+```mermaid
+---
+config:
+  theme: neutral
+  look: neo
+---
+flowchart TD
+    A["Christmas"] -- Get money --> B("Go shopping")
+    B --> C{"Let me think"}
+    C -- One --> D["Laptop"]
+    C -- Two --> E["iPhone"]
+    C -- Three --> F["fa:fa-car Car"]
+    A --> n5["Untitled Node"]
+    n6["Untitled Node"]
