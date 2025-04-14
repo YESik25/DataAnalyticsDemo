@@ -1,3 +1,3 @@
 # Data Analytics Demo
-[View the index page](index.html)
+[Summary webpage with link to code](index.html)
 add
