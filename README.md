@@ -3,7 +3,13 @@ Project Summary as static HTML File
 Access the project summary and source code in a static HTML format through the [index.html](index.html) file.  
 
 
-
+## Table of Contents
+- [Introduction](#introduction)
+- [Data Preparation](#data-preparation)
+- [Academic References](#academic-references)
+- [Analysis Methods](#analysis-methods)
+- [Visualization](#visualization)
+- [Conclusion](#conclusion)
 
 - **Introduction**
     - Overview of the project
