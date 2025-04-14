@@ -6,58 +6,33 @@
     <title>Data Analytics Demo</title>
     <style>
         body {
-            display: flex;
             margin: 0;
             font-family: Arial, sans-serif;
-            line-height: 1.6; /* Improves text readability */
+            line-height: 1.6;
         }
-        nav {
-            width: 220px; /* Slightly wider for better spacing */
+        header {
+            text-align: center;
+            padding: 20px;
             background-color: #f4f4f4;
-            padding: 20px; /* Increased padding for better alignment */
-            box-shadow: 2px 0 5px rgba(0, 0, 0, 0.1);
-            position: fixed;
-            height: 100%;
-            overflow-y: auto;
-        }
-        nav h2 {
-            margin-top: 0; /* Removes unnecessary top margin */
-        }
-        nav ul {
-            list-style: none;
-            padding: 0;
-        }
-        nav ul li {
-            margin: 15px 0; /* Adds more spacing between links */
-        }
-        nav ul li a {
-            text-decoration: none;
-            color: #333;
-            font-weight: bold; /* Makes links more prominent */
-        }
-        nav ul li a:hover {
-            color: #007BFF;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
         }
         main {
-            margin-left: 240px; /* Matches the width of the sidebar */
             padding: 20px;
-            flex: 1;
+            max-width: 800px;
+            margin: 0 auto;
         }
         main h2 {
-            margin-top: 40px; /* Adds spacing above headings */
-            border-bottom: 2px solid #007BFF; /* Adds a visual separator */
+            margin-top: 40px;
+            border-bottom: 2px solid #007BFF;
             padding-bottom: 5px;
         }
         main p {
-            margin-bottom: 20px; /* Adds spacing between paragraphs */
+            margin-bottom: 20px;
         }
         footer {
             text-align: center;
             padding: 10px;
             background-color: #f4f4f4;
-            position: fixed;
-            bottom: 0;
-            width: 100%;
             box-shadow: 0 -2px 5px rgba(0, 0, 0, 0.1);
         }
     </style>
@@ -66,17 +41,6 @@
     <header>
         <h1>Data Analytics Demo by Ville Nurminen</h1>
     </header>
-    <nav>
-        <h2>Table of Contents</h2>
-        <ul>
-            <li><a href="#introduction">Introduction</a></li>
-            <li><a href="#data-preparation">Data Preparation</a></li>
-            <li><a href="#academic-references">Academic References</a></li>
-            <li><a href="#analysis-methods">Analysis Methods</a></li>
-            <li><a href="#visualization">Visualization</a></li>
-            <li><a href="#conclusion">Conclusion</a></li>
-        </ul>
-    </nav>
     <main>
         <section id="introduction">
             <h2>Introduction</h2>
@@ -90,7 +54,6 @@
         <section id="academic-references">
             <h2>Academic References</h2>
             <p>This project is heavily based on academic research conducted by the Ivey Business School, particularly the Ben Graham Centre for Value Investing. The references and resources used during the data preparation process are listed here. For further details, visit the <a href="https://www.ivey.uwo.ca/bengrahaminvesting/" target="_blank">Ivey Business School - Ben Graham Centre for Value Investing</a>.</p>
-            <marquee behavior="scroll" direction="left">Explore the academic references and resources for deeper insights!</marquee>
         </section>
         <section id="analysis-methods">
             <h2>Analysis Methods</h2>
