@@ -1,3 +1,3 @@
 # Data Analytics Demo
-[Summary webpage with link to code](index.html)
-add
+[Project Summary and Source Code](index.html)  
+Explore the project overview and access the complete source code.
