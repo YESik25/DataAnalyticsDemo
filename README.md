@@ -27,7 +27,7 @@ The scope of this excersice covers S&P500 data.
 
 # Tools and techniques
 
-## Summary of tools:
+## Summary of libraries used:
 | Tool/Library | Description |
 |--------------|-------------|
 | <img src="htmlsupport/NumPy.svg" alt="NumPy Logo" height="60" style="margin-right: 20px;"> | NumPy: A library for numerical computations in Python, supporting arrays and matrices. |
@@ -36,7 +36,8 @@ The scope of this excersice covers S&P500 data.
 | <img src="htmlsupport/scikit.svg" alt="Scikit Logo" height="60" style="margin-right: 20px;"> | Scikit-learn: A machine learning library for Python. |
 | <img src="htmlsupport/pandas.svg" alt="Pandas Logo" height="60" style="margin-right: 20px;"> | Pandas: A data manipulation and analysis library for Python. |
 | <img src="htmlsupport/Jupyter.svg" alt="Jupyter Logo" height="60" style="margin-right: 20px;"> | Jupyter Notebook: An interactive environment for running Python code. |
-
+|              | Python Datamule: A library for efficient data extraction and transformation from SEC EDGAR. |
+|              | SP500 Market Data Downloader: A tool for retrieving historical and real-time market data for the S&P 500 index. |
 
 ## Diagram of data and tools used in this project:
 
