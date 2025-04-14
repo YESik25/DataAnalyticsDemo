@@ -27,9 +27,11 @@ The scope of this excersice covers S&P500 data.
 
 # Tools and techniques
 
-## Table summary of tools:
+## Summary of tools:
 <img src="htmlsupport/NumPy.svg" alt="NumPy Logo" height="60" style="margin-right: 20px;"><img src="htmlsupport/python.svg" alt="Python Logo" height="60" style="margin-right: 20px;"><img src="htmlsupport/seaborn.svg" alt="Seaborn Logo" height="60" style="margin-right: 20px;"><img src="htmlsupport/scikit.svg" alt="Scikit Logo" height="60" style="margin-right: 20px;"><img src="htmlsupport/pandas.svg" alt="Pandas Logo" height="60" style="margin-right: 20px;"><img src="htmlsupport/Jupyter.svg" alt="Jupyter Logo" height="60" style="margin-right: 20px;">
 
+
+## Diagram of data and tool used in this project:
 ```mermaid
 ---
 config:
@@ -61,7 +63,6 @@ flowchart TB
     style n15 stroke:#000000,fill:transparent
     style n16 stroke:#000000,fill:transparent
     style n17 stroke:#000000,fill:transparent
-
 ```
 
 ### NymPy
