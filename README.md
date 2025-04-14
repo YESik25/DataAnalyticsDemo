@@ -28,10 +28,18 @@ The scope of this excersice covers S&P500 data.
 # Tools and techniques
 
 ## Summary of tools:
-<img src="htmlsupport/NumPy.svg" alt="NumPy Logo" height="60" style="margin-right: 20px;"><img src="htmlsupport/python.svg" alt="Python Logo" height="60" style="margin-right: 20px;"><img src="htmlsupport/seaborn.svg" alt="Seaborn Logo" height="60" style="margin-right: 20px;"><img src="htmlsupport/scikit.svg" alt="Scikit Logo" height="60" style="margin-right: 20px;"><img src="htmlsupport/pandas.svg" alt="Pandas Logo" height="60" style="margin-right: 20px;"><img src="htmlsupport/Jupyter.svg" alt="Jupyter Logo" height="60" style="margin-right: 20px;">
+| Tool/Library | Description |
+|--------------|-------------|
+| <img src="htmlsupport/NumPy.svg" alt="NumPy Logo" height="60" style="margin-right: 20px;"> | NumPy: A library for numerical computations in Python, supporting arrays and matrices. |
+| <img src="htmlsupport/python.svg" alt="Python Logo" height="60" style="margin-right: 20px;"> | Python: The programming language used for this project. |
+| <img src="htmlsupport/seaborn.svg" alt="Seaborn Logo" height="60" style="margin-right: 20px;"> | Seaborn: A Python visualization library based on Matplotlib. |
+| <img src="htmlsupport/scikit.svg" alt="Scikit Logo" height="60" style="margin-right: 20px;"> | Scikit-learn: A machine learning library for Python. |
+| <img src="htmlsupport/pandas.svg" alt="Pandas Logo" height="60" style="margin-right: 20px;"> | Pandas: A data manipulation and analysis library for Python. |
+| <img src="htmlsupport/Jupyter.svg" alt="Jupyter Logo" height="60" style="margin-right: 20px;"> | Jupyter Notebook: An interactive environment for running Python code. |
 
 
-## Diagram of data and tool used in this project:
+## Diagram of data and tools used in this project:
+
 ```mermaid
 ---
 config:
