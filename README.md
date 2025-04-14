@@ -4,6 +4,7 @@ Data Analytics Demo
 
 
 # Table of Contents
+TÄMÄ PITTÄÄ PÄIVITTÄÄ SITTEN LOPUKSI
 - [Introduction](#introduction)
 - [Data Preparation](#data-preparation)
 - [Academic References](#academic-references)
@@ -15,6 +16,8 @@ Data Analytics Demo
 
 This section provides an overview of the purpose and scope of the Data Analytics Demo. The repository showcases Python-based data analytics techniques, with a focus on financial statement analysis. Authored by Ville Nurminen, the project is intended solely for demonstration purposes, including all data, analyses, and conclusions. This project is covered under the [MIT License](LICENSE), allowing for reuse with proper attribution.
 
+[requirements.txt](requirements.txt): This file lists all the Python libraries and dependencies required to run the project. Install them using `pip install -r requirements.txt`.
+
 [Ville Nurminen's LinkedIn Profile](https://www.linkedin.com/in/villenurminen/)
 
 # Academic framework & value investing model
@@ -23,7 +26,7 @@ This section outlines the various analytical methods employed in the project. Th
 
 The scope of this excersice covers S&P500 data.
 
-
+Key formulas and functions
 
 # Tools and techniques
 
@@ -74,13 +77,21 @@ flowchart TB
     style n17 stroke:#000000,fill:transparent
 ```
 
-### NymPy
 
-    - Statistical techniques
-    - Machine learning models
-## Visualization
-    - Graphs and charts
-    - Interactive dashboards
-## Conclusion
-    - Summary of findings
-    - Future work and recommendations
+
+## Dataframe structure and key variables
+Tähän kuvaus donwloadatuista tauloista ja miten löytyy esim tase loppusumma jne
+
+# Descriping the data
+kuvaajia ja sen semmoista esim industry classification
+
+# Analysing the data
+tähän kova ydin
+
+## Formulas and functions
+
+määritellään ensin akateemiseen taustaan viitaten funktiot ja muu laskenta
+
+## Machine learning models and predictions
+
+# Conclusions and further development ideas
