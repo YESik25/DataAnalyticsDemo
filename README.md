@@ -1,5 +1,5 @@
 # Data Analytics Demo
-[Project Summary as Static HTML File](index.html)  
+Project Summary as static HTML File
 Access the project summary and source code in a static HTML format through the [index.html](index.html) file.  
 
 ## Table of Contents
