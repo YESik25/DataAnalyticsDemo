@@ -43,14 +43,24 @@ The scope of this excersice covers S&P500 data.
 ```mermaid
 ---
 config:
-  theme: neutral
-  look: neo
+  layout: fixed
 ---
-flowchart TD
-    A["Christmas"] -- Get money --> B("Go shopping")
-    B --> C{"Let me think"}
-    C -- One --> D["Laptop"]
-    C -- Two --> E["iPhone"]
-    C -- Three --> F["fa:fa-car Car"]
-    A --> n5["Untitled Node"]
-    n6["Untitled Node"]
+flowchart TB
+    A{{"GitHub repository"}} <--> n8["Jupyter Notebook(s) for data analyses"] & nl["Pandas Dataframe"]
+    nl <--> n9["Python Datamule API"]
+    nl --> n10["SP500 Data loader API"]
+    n9 --> n12["The Securities and Exchange Commission (EDGAR)"]
+    n10 --> n13["Yahoo Finance"]
+    n8@{ shape: proc}
+    nl@{ shape: disk}
+    n9@{ shape: subproc}
+    n10@{ shape: subproc}
+    n12@{ shape: db}
+    n13@{ shape: db}
+    style A stroke:#000000,fill:#FFFFFF
+    style n8 stroke:#000000,fill:#FFFFFF
+    style nl stroke:#000000,fill:#FFFFFF
+    style n9 stroke:#000000,fill:#FFFFFF
+    style n10 stroke:#000000
+    style n12 stroke:#000000
+    style n13 stroke:#000000
