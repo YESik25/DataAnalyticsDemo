@@ -57,10 +57,10 @@ flowchart TB
     style n10 stroke:#000000,fill:transparent
     style n12 stroke:#000000,fill:transparent
     style n13 stroke:#000000,fill:transparent
-    style n14 stroke:#000000
-    style n15 stroke:#000000
-    style n16 stroke:#000000
-    style n17 stroke:#000000
+    style n14 stroke:#000000,fill:transparent
+    style n15 stroke:#000000,fill:transparent
+    style n16 stroke:#000000,fill:transparent
+    style n17 stroke:#000000,fill:transparent
 
 ```
 
