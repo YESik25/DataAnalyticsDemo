@@ -16,3 +16,5 @@ The BIC is recommended when goodness of fit is prioritized. The AIC is recommend
 
 variance inflation factor (VIF).VIF over 5 suggests looking at the issue more closely
 Breusch–Pagan test
+Durbin–Watson statistic 1 step backwards
+Breusch-Godfrey (BG) test.
