@@ -31,16 +31,17 @@ Key formulas and functions
 # Tools and techniques
 
 ## Summary of libraries used:
-| Tool/Library | Description |
-|--------------|-------------|
-| <div align="center"><img src="htmlsupport/NumPy.svg" alt="NumPy Logo" height="60"></div> | NumPy: A library for numerical computations in Python, supporting arrays and matrices. |
-| <div align="center"><img src="htmlsupport/python.svg" alt="Python Logo" height="60"></div> | Python: The programming language used for this project. |
-| <div align="center"><img src="htmlsupport/seaborn.svg" alt="Seaborn Logo" height="60"></div> | Seaborn: A Python visualization library based on Matplotlib. |
-| <div align="center"><img src="htmlsupport/scikit.svg" alt="Scikit Logo" height="60"></div> | Scikit-learn: A machine learning library for Python. |
-| <div align="center"><img src="htmlsupport/pandas.svg" alt="Pandas Logo" height="60"></div> | Pandas: A data manipulation and analysis library for Python. |
-| <div align="center"><img src="htmlsupport/Jupyter.svg" alt="Jupyter Logo" height="60"></div> | Jupyter Notebook: An interactive environment for running Python code. |
-|              | Python Datamule: A library for efficient data extraction and transformation from SEC EDGAR. |
-|              | SP500 Market Data Downloader: A tool for retrieving historical and real-time market data for the S&P 500 index. |
+| Tool/Library | Description | Homepage |
+|--------------|-------------|----------|
+| <div align="center"><img src="htmlsupport/NumPy.svg" alt="NumPy Logo" height="60"></div> | NumPy: A library for numerical computations in Python, supporting arrays and matrices. | [NumPy Homepage](https://numpy.org/) |
+| <div align="center"><img src="htmlsupport/python.svg" alt="Python Logo" height="60"></div> | Python: The programming language used for this project. | [Python Homepage](https://www.python.org/) |
+| <div align="center"><img src="htmlsupport/seaborn.svg" alt="Seaborn Logo" height="60"></div> | Seaborn: A Python visualization library based on Matplotlib. | [Seaborn Homepage](https://seaborn.pydata.org/) |
+| <div align="center"><img src="htmlsupport/scikit.svg" alt="Scikit Logo" height="60"></div> | Scikit-learn: A machine learning library for Python. | [Scikit-learn Homepage](https://scikit-learn.org/) |
+| <div align="center"><img src="htmlsupport/pandas.svg" alt="Pandas Logo" height="60"></div> | Pandas: A data manipulation and analysis library for Python. | [Pandas Homepage](https://pandas.pydata.org/) |
+| <div align="center"><img src="htmlsupport/Jupyter.svg" alt="Jupyter Logo" height="60"></div> | Jupyter Notebook: An interactive environment for running Python code. | [Jupyter Homepage](https://jupyter.org/) |
+|              | Python Datamule: A library for efficient data extraction and transformation from SEC EDGAR. | [Python Datamule Homepage](https://github.com/your-datamule-link) |
+|              | SP500 Market Data Downloader: A tool for retrieving historical and real-time market data for the S&P 500 index. | [SP500 Market Data Downloader Homepage](https://github.com/your-sp500-link) |
+|              | yFinance: A Python library for accessing financial data from Yahoo Finance. | [yFinance Homepage](https://pypi.org/project/yfinance/) |
 
 ## Diagram of data and tools used in this project:
 
