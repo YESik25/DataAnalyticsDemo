@@ -20,16 +20,6 @@ This section provides an overview of the purpose and scope of the Data Analytics
 
 [Ville Nurminen's LinkedIn Profile](https://www.linkedin.com/in/villenurminen/)
 
-# Academic framework & value investing model
-
-This section outlines the various analytical methods employed in the project. These include statistical techniques and machine learning models, which are applied to derive insights from financial data, specifically focusing on financial statement analyzes. For more information on the academic foundation of these methods, visit the [Ben Graham Centre for Value Investing](https://www.ivey.uwo.ca/bengrahaminvesting/). Academic references are further quoted when relevant in their respective sections. 
-
-The scope of this excersice covers S&P500 data.
-
-Key formulas and functions
-
-# Tools and techniques
-
 ## Summary of libraries used:
 | Tool/Library | Description | Homepage |
 |--------------|-------------|----------|
@@ -41,7 +31,19 @@ Key formulas and functions
 | <div align="center"><img src="htmlsupport/Jupyter.svg" alt="Jupyter Logo" height="60"></div> | Jupyter Notebook: An interactive environment for running Python code. | [Jupyter Homepage](https://jupyter.org/) |
 |              | Python Datamule: A library for efficient data extraction and transformation from SEC EDGAR. | [Python Datamule Homepage](https://github.com/your-datamule-link) |
 |              | SP500 Market Data Downloader: A tool for retrieving historical and real-time market data for the S&P 500 index. | [SP500 Market Data Downloader Homepage](https://github.com/your-sp500-link) |
-|              | yFinance: A Python library for accessing financial data from Yahoo Finance. | [yFinance Homepage](https://pypi.org/project/yfinance/) |
+| <div align="center"><img src="htmlsupport/simfin.png" alt="SimFin Logo" height="60"></div> | SimFin: A platform for accessing financial data and analytics. | [SimFin Homepage](https://www.simfin.com/en/) |
+
+# Define the Objective
+
+This section outlines the various analytical methods employed in the project. These include statistical techniques and machine learning models, which are applied to derive insights from financial data, specifically focusing on financial statement analyzes. For more information on the academic foundation of these methods, visit the [Ben Graham Centre for Value Investing](https://www.ivey.uwo.ca/bengrahaminvesting/). Academic references are further quoted when relevant in their respective sections. 
+
+The scope of this excersice covers S&P500 data.
+
+Key formulas and functions
+
+# Collect Data
+
+
 
 ## Diagram of data and tools used in this project:
 
