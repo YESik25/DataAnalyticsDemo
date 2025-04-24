@@ -1,3 +1,6 @@
 
-# All command examples are for Windows OS. For Linux/Mac, use the appropriate command.
+# All command examples are for bash shell
+# Install SimFin
 #pip install simfin
+# Installing pandas
+#pip install pandas
