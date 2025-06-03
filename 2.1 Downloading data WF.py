@@ -17,3 +17,20 @@ df = sf.load_income(variant='annual', market='us')
 print(df.loc['MSFT', [REVENUE, NET_INCOME]])
 
 
+import requests
+import pandas as pd
+
+url = "https://backend.simfin.com/api/v3/companies/prices/verbose?ticker=AAPL&ratios=true&asreported=false&start=2015-01-01&end=2024-12-31"
+
+headers = {
+    "accept": "application/json",
+    "Authorization": "3cb06a54-7e4e-49c6-86a2-2f249081d1e8"
+}
+
+response = requests.get(url, headers=headers)
+data = response.json()
+df_prices = pd.DataFrame(data['data'])
+df_prices.to_csv('AAPL_prices.csv', index=False)
+print(response.text)
+print(df_prices.info())
+print(df_prices.head())
