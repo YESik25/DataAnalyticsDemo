@@ -9,13 +9,8 @@ if not os.path.exists(file_path):
 else:
     try:
         # Load the data
-        df = pd.read_csv(file_path, parse_dates=['Date'])
+        df = pd.read_csv(file_path, sep=';', parse_dates=['Date'])
         print("File loaded successfully.")
-        # Apply your criterion (example: keep rows where 'Close' > 100)
-        filtered_df = df[pd.to_datetime(df['Date']) > pd.to_datetime('2014-12-31')]
-        # Overwrite the original file with filtered data
-#        filtered_df.to_csv(file_path, index=False)
-#        print("Filtered data saved.")
     except Exception as e:
         print(f"Error reading or processing the file: {e}")
 print(df.head())
