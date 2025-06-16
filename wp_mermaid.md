@@ -1,4 +1,4 @@
-```mermaid
+```<mermaid
 ---
 config:
   layout: fixed
@@ -29,4 +29,17 @@ flowchart TB
     style n15 stroke:#000000,fill:transparent
     style n16 stroke:#000000,fill:transparent
     style n17 stroke:#000000,fill:transparent
+```
+
+```mermaid
+flowchart TD
+  A["sinfindata/"] --> B["companies.csv"]
+  A --> C["financials.csv"]
+  A --> D["prices.csv"]
+  A --> E["sectors.csv"]
+  style A stroke:#000000,fill:transparent
+  style B stroke:#000000,fill:transparent
+  style C stroke:#000000,fill:transparent
+  style D stroke:#000000,fill:transparent
+  style E stroke:#000000,fill:transparent
 ```
