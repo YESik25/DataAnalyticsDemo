@@ -1,6 +1,11 @@
 graph TD
     Repo[/"GitHub Repository"/]
-    R[(Database)]
+    R[(Pandas DataFrame)]
+    JN["Jupyter Notebooks"]
+    AW1["Analysis Workbook 1"]
+    AW2["Analysis Workbook 2"]
+    AW3["Analysis Workbook 3"]
+    AW4["Analysis Workbook 4"]
     A[/simfindata/SP500.csv/<br/>
       /simfindata/us-balance-annual.csv/<br/>
       /simfindata/us-balance-ttm-full.csv/<br/>
@@ -12,5 +17,9 @@ graph TD
       /simfindata/us-shareprices-daily.csv/]
 
     Repo --- R
+    Repo --- JN
     R --- A
-  
+    JN --- AW1
+    JN --- AW2
+    JN --- AW3
+    JN --- AW4
