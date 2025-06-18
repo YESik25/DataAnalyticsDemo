@@ -31,3 +31,6 @@ MANIFEST
 
 
 .pytest_cache/
+
+# Ignore big file
+us-shareprices-monthly.csv
